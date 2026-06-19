@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"im_cacher/protocol/resp"
+	"github.com/sardor-innatov/im_cacher_light/protocol/resp"
 )
 
 // SyncPolicy represents a file's fsync policy.

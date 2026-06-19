@@ -2,11 +2,12 @@ package cache
 
 import (
 	"hash/fnv"
-	"im_cacher/aof"
-	"im_cacher/options"
-	"im_cacher/protocol/resp"
 	"sync"
 	"time"
+
+	"github.com/sardor-innatov/im_cacher_light/aof"
+	"github.com/sardor-innatov/im_cacher_light/options"
+	"github.com/sardor-innatov/im_cacher_light/protocol/resp"
 )
 
 type dictEntry struct {
@@ -30,7 +31,7 @@ type Dict struct {
 func NewDict(opts options.Options) *Dict {
 
 	aofObj, err := aof.OpenAOF(opts.AOFpath)
-	if err != nil{
+	if err != nil {
 		panic(err.Error())
 	}
 

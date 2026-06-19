@@ -1,7 +1,7 @@
 package protocol
 
 import (
-	"im_cacher/protocol/resp"
+	"github.com/sardor-innatov/im_cacher_light/protocol/resp"
 )
 
 
